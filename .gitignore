@@ -1,1 +1,17 @@
-_pycache_/
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais de IDE
+.idea/
+.vscode/
+
+# Informações sensíveis
+.env
+.env.*
+!.env.example

@@ -1,7 +1,9 @@
 import pygame
 
+
 class Ship:
     """Classe para gerenciar espaçonave"""
+
     def __init__(self, ai_game):
         """Inicializa a espaçonave e define sua posição inicial"""
         self.screen = ai_game.screen

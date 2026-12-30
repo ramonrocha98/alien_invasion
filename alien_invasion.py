@@ -37,3 +37,4 @@ if __name__ == '__main__':
     # Cria instância do jogo e o executa
     ai = AlienInvasion()
     ai.run_game()
+
